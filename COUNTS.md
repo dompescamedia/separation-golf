@@ -2,9 +2,9 @@
 
 Live view: https://separationgolf.com/admin.html
 
-Updated Dec 16, 2026 10:56 AM Eastern.
+Updated Dec 17, 2026 6:37 AM Eastern.
 
-- Devices that have ever opened the game: 238
+- Devices that have ever opened the game: 239
 
 | Day | Visitors | Games played | Started the Daily | Holed the Daily | Gave up |
 |---|---|---|---|---|---|
@@ -29,13 +29,13 @@ Updated Dec 16, 2026 10:56 AM Eastern.
 | 2026-11-02 (Daily #43) | 0 | 0 | 0 | 0 | 0 |
 | 2026-11-03 (Daily #44) | 0 | 0 | 0 | 0 | 0 |
 | 2026-11-04 (Daily #45) | 0 | 0 | 0 | 0 | 0 |
-| 2026-11-05 (Daily #46) | 0 | 17 | 4 | 4 | 0 |
+| 2026-11-05 (Daily #46) | 3 | 17 | 4 | 4 | 0 |
 | 2026-11-06 (Daily #47) | 2 | 11 | 2 | 2 | 0 |
 | 2026-11-07 (Daily #48) | 2 | 3 | 2 | 2 | 0 |
 | 2026-11-08 (Daily #49) | 2 | 11 | 2 | 2 | 0 |
 | 2026-11-09 (Daily #50) | 3 | 1 | 1 | 1 | 0 |
 | 2026-11-10 (Daily #51) | 3 | 11 | 2 | 2 | 0 |
-| 2026-11-11 (Daily #52) | 4 | 0 | 0 | 0 | 0 |
+| 2026-11-11 (Daily #52) | 0 | 0 | 0 | 0 | 0 |
 | 2026-11-12 (Daily #53) | 0 | 0 | 0 | 0 | 0 |
 | 2026-11-13 (Daily #54) | 0 | 0 | 0 | 0 | 0 |
 | 2026-11-14 (Daily #55) | 0 | 0 | 0 | 0 | 0 |
@@ -71,3 +71,4 @@ Updated Dec 16, 2026 10:56 AM Eastern.
 | 2026-12-14 (Daily #85) | 0 | 0 | 0 | 0 | 0 |
 | 2026-12-15 (Daily #86) | 0 | 0 | 0 | 0 | 0 |
 | 2026-12-16 (Daily #87) | 0 | 0 | 0 | 0 | 0 |
+| 2026-12-17 (Daily #88) | 0 | 0 | 0 | 0 | 0 |
